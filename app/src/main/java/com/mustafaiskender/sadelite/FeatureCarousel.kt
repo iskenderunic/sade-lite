@@ -227,7 +227,11 @@ class FeaturePageView(context: Context, private val type: Int, private val feeds
             R.string.weather_details,
             weather.high.roundToInt(), weather.low.roundToInt(), weather.feels.roundToInt(),
         ).uppercase(locale)
-        val detailsBaseline = bottom - dp(4f)
+        // Open-Meteo, verinin gösterildiği yerde kaynağın belirtilmesini ister (CC BY 4.0).
+        // Sayfanın en altında, sol kenarda durur: orası her duvar kağıdında koyu kalan bölgedir.
+        text(canvas, "OPEN-METEO.COM", left, bottom - dp(4f), sp(8f), regular, dim, 0.16f)
+
+        val detailsBaseline = bottom - dp(20f)
         text(canvas, details, left, detailsBaseline, sp(10f), regular, dim, 0.14f)
 
         val condition = context.getString(conditionText(weather.code))
@@ -239,11 +243,7 @@ class FeaturePageView(context: Context, private val type: Int, private val feeds
         val placeBaseline = top - dp(16f)
         paint.color = accent
         canvas.drawCircle(left + dp(3f), placeBaseline - sp(10f) * 0.36f, dp(3f), paint)
-        val place = weather.place.uppercase(locale)
-        text(canvas, place, left + dp(14f), placeBaseline, sp(10f), regular, dim, 0.2f)
-        // Open-Meteo, verinin gösterildiği yerde kaynağın belirtilmesini ister (CC BY 4.0).
-        val placeWidth = paint.measureText(place)
-        text(canvas, "·  OPEN-METEO.COM", left + dp(14f) + placeWidth + dp(8f), placeBaseline, sp(8f), regular, dim, 0.16f)
+        text(canvas, weather.place.uppercase(locale), left + dp(14f), placeBaseline, sp(10f), regular, dim, 0.2f)
     }
 
     /** Dolar, euro, gram altın, BTC ve ETH; her satırda değer ve günlük değişim. */
