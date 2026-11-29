@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ana sayfadaki favori satırı: uygulama listesindeki satırdan daha küçük ve daha sıkı.
+     Sol boşluk 8dp: ikon çizimlerinin kendi iç payı (yaklaşık 4dp) ile birlikte ikonun görünen
+     sol kenarı, ayırım barındaki yazının başladığı hizaya (12dp) denk gelir. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:minHeight="46dp"
+    android:orientation="horizontal"
+    android:paddingStart="8dp"
+    android:paddingEnd="12dp">
+
+    <ImageView
+        android:id="@+id/icon"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_marginEnd="18dp"
+        android:importantForAccessibility="no"
+        android:scaleType="fitCenter" />
+
+    <TextView
+        android:id="@+id/label"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:ellipsize="end"
+        android:letterSpacing="0.03"
+        android:maxLines="1"
+        android:shadowColor="#D9000000"
+        android:shadowRadius="7"
+        android:textColor="@color/cream"
+        android:textSize="15.5sp" />
+
+</LinearLayout>

@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.mustafaiskender.sadelite.GestureLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:defaultFocusHighlightEnabled="false"
+    android:focusable="true"
+    android:focusableInTouchMode="true">
+
+    <!-- Duvar kağıdının üstündeki karartma -->
+    <View
+        android:id="@+id/scrim"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#000000" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="88dp"
+        android:background="@drawable/top_shade" />
+
+    <View
+        android:layout_width="250dp"
+        android:layout_height="match_parent"
+        android:background="@drawable/left_shade" />
+
+    <!-- Ana ekran: özellik sayfaları, ayırım barı (tarih + noktalar) ve favoriler.
+         Bar, özellik alanı ile favorilerin tam ortasında durur: üstündeki ve altındaki boşluk eşittir. -->
+    <LinearLayout
+        android:id="@+id/home"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="12dp">
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1.5" />
+
+        <!-- Özellik sayfaları; içerik koddan eklenir -->
+        <com.mustafaiskender.sadelite.CarouselView
+            android:id="@+id/carousel"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginEnd="12dp">
+
+            <LinearLayout
+                android:id="@+id/pages"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:orientation="horizontal" />
+        </com.mustafaiskender.sadelite.CarouselView>
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="0.6" />
+
+        <!-- Ayırım barı -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/date"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:fontFamily="sans-serif"
+                android:letterSpacing="0.06"
+                android:paddingStart="12dp"
+                android:paddingTop="10dp"
+                android:paddingEnd="12dp"
+                android:paddingBottom="10dp"
+                android:shadowColor="#D9000000"
+                android:shadowRadius="7"
+                android:textColor="@color/cream"
+                android:textSize="14sp" />
+
+            <com.mustafaiskender.sadelite.DotsView
+                android:id="@+id/dots"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="0dp" />
+        </LinearLayout>
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="0.6" />
+
+        <LinearLayout
+            android:id="@+id/favorites"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+    </LinearLayout>
+
+    <!-- Uygulama listesi -->
+    <LinearLayout
+        android:id="@+id/drawer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="56dp"
+        android:visibility="gone">
+
+        <!-- "Son kullanılanlar" modunda arama kutusunun yerini alır -->
+        <TextView
+            android:id="@+id/drawer_title"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="12dp"
+            android:gravity="center_vertical"
+            android:letterSpacing="0.2"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:text="@string/recents_title"
+            android:textAllCaps="true"
+            android:textColor="@color/cream_dim"
+            android:textSize="12sp"
+            android:visibility="gone" />
+
+        <EditText
+            android:id="@+id/search"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="12dp"
+            android:background="@null"
+            android:fontFamily="sans-serif-light"
+            android:hint="@string/search_hint"
+            android:imeOptions="actionGo|flagNoExtractUi"
+            android:importantForAutofill="no"
+            android:inputType="text|textNoSuggestions"
+            android:letterSpacing="0.03"
+            android:maxLines="1"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:textColor="@color/cream"
+            android:textColorHint="@color/cream_faint"
+            android:textSize="20sp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="12dp"
+            android:background="@color/cream_faint" />
+
+        <ListView
+            android:id="@+id/list"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:clipToPadding="false"
+            android:divider="@null"
+            android:dividerHeight="0dp"
+            android:listSelector="@drawable/row_bg"
+            android:overScrollMode="never"
+            android:paddingTop="8dp"
+            android:paddingBottom="24dp"
+            android:scrollbars="none" />
+    </LinearLayout>
+
+    <!-- Kilit ekranı yüzü: isteğe bağlı kendi duvar kağıdı (fotoğraf ya da video) ve üstünde saat.
+         Çift dokununca kilit açma istenir. -->
+    <FrameLayout
+        android:id="@+id/cover"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone">
+
+        <ImageView
+            android:id="@+id/lock_image"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:importantForAccessibility="no"
+            android:scaleType="centerCrop"
+            android:visibility="gone" />
+
+        <TextureView
+            android:id="@+id/lock_video"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone" />
+
+        <View
+            android:id="@+id/lock_dim"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:alpha="0"
+            android:background="#000000" />
+
+        <com.mustafaiskender.sadelite.ClockCoverView
+            android:id="@+id/clock"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </FrameLayout>
+
+    <!-- Harf şeridi: listede hep görünür, ana sayfada tek bir butona iner -->
+    <com.mustafaiskender.sadelite.AlphabetIndexView
+        android:id="@+id/index"
+        android:layout_width="140dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end|center_vertical" />
+
+</com.mustafaiskender.sadelite.GestureLayout>

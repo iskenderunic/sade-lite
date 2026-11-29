@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cream">#EDE6DA</color>
+    <color name="cream_dim">#A6EDE6DA</color>
+    <color name="cream_faint">#4DEDE6DA</color>
+    <color name="accent">#F2B544</color>
+    <color name="backing">#990B0D10</color>
+    <color name="rate_up">#8FCF9E</color>
+    <color name="rate_down">#E58F84</color>
+    <color name="ink">#0B0D10</color>
+    <color name="ripple">#26FFFFFF</color>
+</resources>

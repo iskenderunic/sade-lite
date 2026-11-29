@@ -1,0 +1,21 @@
+# Derleme çıktıları
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+
+# İmza anahtarı ve parolaları: asla depoya girmez
+keystore.properties
+*.jks
+*.keystore
+*.p12
+
+# Yayına girmeyen kişisel/yerel dosyalar
+local-only/
+
+# Editör ve işletim sistemi
+.DS_Store
+*.iml
+.idea/
+.claude/

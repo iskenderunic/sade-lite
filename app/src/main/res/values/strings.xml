@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Sade Lite</string>
+
+
+    <string name="search_hint">Search apps</string>
+    <string name="favorites_hint">Swipe up, then long-press an app to pin it here</string>
+    <string name="cant_open">Couldn\'t open the app</string>
+    <string name="favorites_full">Favorites are full (max %1$d)</string>
+
+    <string name="app_add_favorite">Add to favorites</string>
+    <string name="app_remove_favorite">Remove from favorites</string>
+    <string name="app_move_up">Move up</string>
+    <string name="app_move_down">Move down</string>
+    <string name="app_hide">Hide</string>
+    <string name="app_info">App info</string>
+    <string name="app_uninstall">Uninstall</string>
+
+    <string name="menu_title" translatable="false">Sade Lite</string>
+    <string name="menu_wallpaper">Home screen wallpaper</string>
+    <string name="menu_dim">Background dim</string>
+    <string name="menu_icons">Icon style</string>
+    <string name="menu_keyboard_on">Open keyboard with app list: on</string>
+    <string name="menu_keyboard_off">Open keyboard with app list: off</string>
+    <string name="menu_hidden">Hidden apps</string>
+    <string name="menu_default_launcher">Set as default launcher</string>
+    <string name="hidden_none">No hidden apps</string>
+    <string name="hidden_title">Tap to unhide</string>
+
+    <string name="percent_fmt">%1$d%%</string>
+    <string name="cover_hint">Double-tap to open</string>
+    <string name="cover_hint_locked">Double-tap to unlock</string>
+    <string name="recents_title">Recent apps</string>
+    <string name="usage_access_message">To show your recently used apps, Sade Lite needs usage access. The data stays on this phone.</string>
+    <string name="usage_access_open">Open settings</string>
+    <string name="wallpaper_video_label" translatable="false">Sade Lite</string>
+    <string name="wallpaper_ocean">Ocean foam (photo)</string>
+    <string name="wallpaper_flame">Blue flame (photo)</string>
+    <string name="menu_lock_wallpaper">Lock screen wallpaper</string>
+    <string name="lock_none">Clock only (black)</string>
+    <string name="wallpaper_flame_video">Blue flame (video)</string>
+    <string name="wallpaper_foam_video">Ocean foam (video)</string>
+    <string name="wallpaper_black">Solid black</string>
+    <string name="wallpaper_choose">Choose another wallpaper</string>
+    <string name="wallpaper_done">Wallpaper changed</string>
+    <string name="wallpaper_failed">Couldn\'t change the wallpaper</string>
+    <string name="weather_title">Weather</string>
+    <string name="weather_loading">Loading…</string>
+    <string name="weather_need_permission">Tap to use your location</string>
+    <string name="weather_no_location">Couldn\'t get your location</string>
+    <string name="weather_failed">Couldn\'t load the weather</string>
+    <string name="weather_my_location">My location</string>
+    <string name="weather_details">↑ %1$d°   ↓ %2$d°   ·   Feels %3$d°</string>
+    <string name="rates_title">Rates</string>
+    <string name="rates_loading">Loading…</string>
+    <string name="rate_usd">Dollar</string>
+    <string name="rate_eur">Euro</string>
+    <string name="rate_gold">Gold (gram)</string>
+    <string name="rate_btc">BTC</string>
+    <string name="rate_eth">ETH</string>
+    <string name="wx_clear">Clear</string>
+    <string name="wx_mostly_clear">Mostly clear</string>
+    <string name="wx_partly_cloudy">Partly cloudy</string>
+    <string name="wx_overcast">Overcast</string>
+    <string name="wx_fog">Fog</string>
+    <string name="wx_drizzle">Drizzle</string>
+    <string name="wx_rain">Rain</string>
+    <string name="wx_freezing_rain">Freezing rain</string>
+    <string name="wx_snow">Snow</string>
+    <string name="wx_showers">Showers</string>
+    <string name="wx_snow_showers">Snow showers</string>
+    <string name="wx_thunder">Thunderstorm</string>
+    <string name="wx_unknown">—</string>
+    <string name="menu_weather_place">Weather location</string>
+    <string name="weather_use_current">Current location</string>
+    <string name="weather_search">Search for a city…</string>
+    <string name="weather_search_hint">City or district name</string>
+    <string name="search_action">Search</string>
+    <string name="weather_not_found">No results</string>
+    <string name="network_error">Couldn\'t connect</string>
+    <string name="menu_font">Font</string>
+    <string name="menu_icon_pack">Icon pack</string>
+    <string name="icon_pack_none">None (app icons)</string>
+    <string name="icon_pack_find">Find icon packs on Play Store</string>
+    <string name="menu_cover_on">Lock screen clock (experimental): on</string>
+    <string name="menu_cover_off">Lock screen clock (experimental): off</string>
+
+    <string name="cover_experimental_title">Lock screen clock (experimental)</string>
+    <string name="cover_experimental_message">When on, if the screen turns off while Sade Lite\'s home screen is in front, its clock is shown on the lock screen; double-tap or swipe up to unlock.\n\nLimitation: if the screen turns off while another app is open, the phone\'s own lock screen appears. Android does not let a background app move in front of the lock screen.\n\nYour phone\'s security lock (pattern, PIN, fingerprint) keeps working exactly as before.</string>
+    <string name="action_enable">Turn on</string>
+    <string name="action_later">Later</string>
+    <string name="action_close">Close</string>
+
+    <string name="welcome_title">Welcome to Sade Lite</string>
+    <string name="welcome_message">How it works:\n\n• Swipe up: all apps and search\n• Swipe down: recent apps\n• Long-press an app in the list: add to favorites, hide, uninstall\n• Swipe the top area sideways: clock, date, weather, rates\n• Long-press the top area: settings (wallpaper, font, icons…)\n• Press and drag the round button on the right: jump to a letter\n\nFor the home button to open Sade Lite, set it as your default home app. You can also do this later from the settings.</string>
+
+    <string name="menu_about">About</string>
+    <string name="about_title" translatable="false">Sade Lite %1$s</string>
+    <string name="about_message">A minimal, dark Android home screen. Free and open source (MIT License).\n\nMade by Mustafa İskender\nmustafaiskender.com\n\nPRIVACY\nNo account, ads, analytics or tracking. Your app list, favorites and usage data never leave the phone. The network is used only for weather and rates; for weather, your approximate location (rounded to about 1 km) or the coordinates of the city you picked are sent.\n\nDATA SOURCES\nWeather: Open-Meteo.com (CC BY 4.0)\nCity search: Open-Meteo, based on GeoNames\nCurrency and gold: Trunçgil Finans\nCrypto: Binance\nRates are for information only; they may be delayed or wrong and are not investment advice.\n\nIMAGES\nOcean: Josh Withers / Unsplash\nBlue flame: Sumit Saharkar / Unsplash\nThe videos were generated from these photos.\n\nFONTS\nOutfit, Josefin Sans, Jost, Montserrat — SIL Open Font License 1.1</string>
+    <string name="about_site">Website</string>
+    <string name="about_licenses">Licenses</string>
+    <string name="licenses_intro">Sade Lite\'s code is under the MIT License. The bundled fonts are distributed under the SIL Open Font License 1.1; the texts follow.</string>
+    <string name="weather_source">Data: Open-Meteo.com</string>
+
+
+    <!-- Sıra, Fonts içindeki sabitlerle aynı olmalı -->
+    <string-array name="fonts">
+        <item>Outfit</item>
+        <item>Josefin Sans</item>
+        <item>Jost</item>
+        <item>Montserrat</item>
+        <item>System font</item>
+    </string-array>
+
+    <string-array name="dim_levels">
+        <item>Light</item>
+        <item>Medium</item>
+        <item>Dark</item>
+        <item>Pure black</item>
+    </string-array>
+    <string-array name="icon_modes">
+        <item>Monochrome</item>
+        <item>Original</item>
+        <item>Text only</item>
+    </string-array>
+</resources>

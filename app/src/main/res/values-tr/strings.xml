@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="search_hint">Uygulama ara</string>
+    <string name="favorites_hint">Yukarı kaydır, bir uygulamaya basılı tutup buraya sabitle</string>
+    <string name="cant_open">Uygulama açılamadı</string>
+    <string name="favorites_full">Favoriler dolu (en fazla %1$d)</string>
+
+    <string name="app_add_favorite">Favorilere ekle</string>
+    <string name="app_remove_favorite">Favorilerden çıkar</string>
+    <string name="app_move_up">Yukarı taşı</string>
+    <string name="app_move_down">Aşağı taşı</string>
+    <string name="app_hide">Gizle</string>
+    <string name="app_info">Uygulama bilgisi</string>
+    <string name="app_uninstall">Kaldır</string>
+
+    <string name="menu_wallpaper">Ana ekran duvar kağıdı</string>
+    <string name="menu_dim">Arka plan karartması</string>
+    <string name="menu_icons">İkon stili</string>
+    <string name="menu_keyboard_on">Liste açılınca klavye: açık</string>
+    <string name="menu_keyboard_off">Liste açılınca klavye: kapalı</string>
+    <string name="menu_hidden">Gizli uygulamalar</string>
+    <string name="menu_default_launcher">Varsayılan launcher yap</string>
+    <string name="hidden_none">Gizli uygulama yok</string>
+    <string name="hidden_title">Göstermek için dokun</string>
+
+    <string name="percent_fmt">%%%1$d</string>
+    <string name="cover_hint">Açmak için çift dokun</string>
+    <string name="cover_hint_locked">Kilidi açmak için çift dokun</string>
+    <string name="recents_title">Son kullanılanlar</string>
+    <string name="usage_access_message">Son kullandığın uygulamaları gösterebilmek için Sade Lite\'a kullanım verilerine erişim izni vermen gerekiyor. Bu bilgi telefondan çıkmaz.</string>
+    <string name="usage_access_open">Ayarları aç</string>
+    <string name="wallpaper_ocean">Okyanus köpüğü (fotoğraf)</string>
+    <string name="wallpaper_flame">Mavi alev (fotoğraf)</string>
+    <string name="menu_lock_wallpaper">Kilit ekranı duvar kağıdı</string>
+    <string name="lock_none">Yalnızca saat (siyah)</string>
+    <string name="wallpaper_flame_video">Mavi alev (video)</string>
+    <string name="wallpaper_foam_video">Okyanus köpüğü (video)</string>
+    <string name="wallpaper_black">Düz siyah yap</string>
+    <string name="wallpaper_choose">Başka duvar kağıdı seç</string>
+    <string name="wallpaper_done">Duvar kağıdı değiştirildi</string>
+    <string name="wallpaper_failed">Duvar kağıdı değiştirilemedi</string>
+    <string name="weather_title">Hava durumu</string>
+    <string name="weather_loading">Yükleniyor…</string>
+    <string name="weather_need_permission">Konumunu kullanmak için dokun</string>
+    <string name="weather_no_location">Konum alınamadı</string>
+    <string name="weather_failed">Hava durumu alınamadı</string>
+    <string name="weather_my_location">Konumum</string>
+    <string name="weather_details">↑ %1$d°   ↓ %2$d°   ·   Hissedilen %3$d°</string>
+    <string name="rates_title">Kurlar</string>
+    <string name="rates_loading">Yükleniyor…</string>
+    <string name="rate_usd">Dolar</string>
+    <string name="rate_eur">Euro</string>
+    <string name="rate_gold">Gram altın</string>
+    <string name="rate_btc">BTC</string>
+    <string name="rate_eth">ETH</string>
+    <string name="wx_clear">Açık</string>
+    <string name="wx_mostly_clear">Az bulutlu</string>
+    <string name="wx_partly_cloudy">Parçalı bulutlu</string>
+    <string name="wx_overcast">Kapalı</string>
+    <string name="wx_fog">Sisli</string>
+    <string name="wx_drizzle">Çisenti</string>
+    <string name="wx_rain">Yağmurlu</string>
+    <string name="wx_freezing_rain">Dondurucu yağmur</string>
+    <string name="wx_snow">Kar yağışlı</string>
+    <string name="wx_showers">Sağanak yağış</string>
+    <string name="wx_snow_showers">Kar sağanağı</string>
+    <string name="wx_thunder">Gök gürültülü fırtına</string>
+    <string name="wx_unknown">—</string>
+    <string name="menu_weather_place">Hava durumu konumu</string>
+    <string name="weather_use_current">Şu anki konum</string>
+    <string name="weather_search">Şehir ara…</string>
+    <string name="weather_search_hint">Şehir ya da ilçe adı</string>
+    <string name="search_action">Ara</string>
+    <string name="weather_not_found">Sonuç bulunamadı</string>
+    <string name="network_error">Bağlantı kurulamadı</string>
+    <string name="menu_font">Yazı tipi</string>
+    <string name="menu_icon_pack">İkon paketi</string>
+    <string name="icon_pack_none">Yok (uygulama ikonları)</string>
+    <string name="icon_pack_find">Play Store\'da ikon paketi ara</string>
+    <string name="menu_cover_on">Kilit ekranı saati (deneysel): açık</string>
+    <string name="menu_cover_off">Kilit ekranı saati (deneysel): kapalı</string>
+
+    <string name="cover_experimental_title">Kilit ekranı saati (deneysel)</string>
+    <string name="cover_experimental_message">Açıkken, ekran Sade Lite ana ekranındayken kapanırsa kilit ekranında Sade Lite\'ın saati görünür; çift dokunarak ya da yukarı kaydırarak kilidi açarsın.\n\nSınırı: ekran başka bir uygulama açıkken kapanırsa telefonun kendi kilit ekranı görünür. Android, arka plandaki bir uygulamanın kilit ekranının önüne geçmesine izin vermiyor.\n\nTelefonun güvenlik kilidi (desen, PIN, parmak izi) her durumda aynen çalışır.</string>
+    <string name="action_enable">Aç</string>
+    <string name="action_later">Sonra</string>
+    <string name="action_close">Kapat</string>
+
+    <string name="welcome_title">Sade Lite\'a hoş geldin</string>
+    <string name="welcome_message">Kısaca nasıl kullanılır:\n\n• Yukarı kaydır: bütün uygulamalar ve arama\n• Aşağı kaydır: son kullanılanlar\n• Listede bir uygulamaya basılı tut: favorilere ekle, gizle, kaldır\n• Üstteki alanı yana kaydır: saat, tarih, hava durumu, kurlar\n• Üstteki alana basılı tut: ayarlar (duvar kağıdı, yazı tipi, ikonlar…)\n• Sağdaki yuvarlak düğmeye basılı tutup sürükle: harfe atla\n\nAna ekran tuşunun Sade Lite\'ı açması için onu varsayılan ana ekran uygulaması yapman gerekir. Bunu sonra ayarlardan da yapabilirsin.</string>
+
+    <string name="menu_about">Hakkında</string>
+    <string name="about_message">Sade ve karanlık bir Android ana ekranı. Ücretsiz ve açık kaynaklıdır (MIT lisansı).\n\nGeliştiren: Mustafa İskender\nmustafaiskender.com\n\nGİZLİLİK\nHesap, reklam, analiz ya da izleme yoktur. Uygulama listen, favorilerin ve kullanım bilgilerin telefondan çıkmaz. İnternete yalnızca hava durumu ve kurlar için bağlanılır; hava durumu için yaklaşık konumun (yaklaşık 1 km\'ye yuvarlanır) ya da seçtiğin şehrin koordinatı gönderilir.\n\nVERİ KAYNAKLARI\nHava durumu: Open-Meteo.com (CC BY 4.0)\nŞehir arama: Open-Meteo, GeoNames verisiyle\nDöviz ve altın: Trunçgil Finans\nKripto: Binance\nKurlar yalnızca bilgi amaçlıdır; gecikmeli ya da hatalı olabilir, yatırım tavsiyesi değildir.\n\nGÖRSELLER\nOkyanus: Josh Withers / Unsplash\nMavi alev: Sumit Saharkar / Unsplash\nVideolar bu fotoğraflardan üretilmiştir.\n\nYAZI TİPLERİ\nOutfit, Josefin Sans, Jost, Montserrat — SIL Open Font License 1.1</string>
+    <string name="about_site">Web sitesi</string>
+    <string name="about_licenses">Lisanslar</string>
+    <string name="licenses_intro">Sade Lite\'ın kodu MIT lisanslıdır. Birlikte gelen yazı tipleri SIL Open Font License 1.1 ile dağıtılır; metinleri aşağıdadır.</string>
+    <string name="weather_source">Veri: Open-Meteo.com</string>
+
+
+    <!-- Sıra, Fonts içindeki sabitlerle aynı olmalı -->
+    <string-array name="fonts">
+        <item>Outfit</item>
+        <item>Josefin Sans</item>
+        <item>Jost</item>
+        <item>Montserrat</item>
+        <item>Sistem yazı tipi</item>
+    </string-array>
+
+    <string-array name="dim_levels">
+        <item>Hafif</item>
+        <item>Orta</item>
+        <item>Koyu</item>
+        <item>Tam siyah</item>
+    </string-array>
+    <string-array name="icon_modes">
+        <item>Tek renk</item>
+        <item>Orijinal</item>
+        <item>Yalnızca metin</item>
+    </string-array>
+</resources>

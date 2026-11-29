@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Yazıların durduğu sol taraf, parlak duvar kağıtlarında da okunsun diye soldan sağa açılan gölge -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:angle="0"
+        android:endColor="#00000000"
+        android:startColor="#80000000" />
+</shape>
