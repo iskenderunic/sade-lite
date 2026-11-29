@@ -11,6 +11,8 @@ Sade, karanlık ve hafif bir Android ana ekranı (launcher). Ücretsiz ve açık
 *English: a minimal, dark, lightweight Android home screen. Free and open source. See the
 short English section at the end.*
 
+![Sade Lite: saat, hava durumu, kurlar ve mavi alev duvar kağıdı](docs/screenshots/00-genel.jpg)
+
 ## Özellikler
 
 - **Ana ekran:** solda en fazla 9 favori, sade bir tarih/pil satırı, hepsi bu.
@@ -22,6 +24,16 @@ short English section at the end.*
 - **Görünüm:** dört yazı tipi, üç ikon stili (tek renk / orijinal / yalnızca metin), ikon paketi desteği.
 - **Uygulama gizleme**, Türkçe ve İngilizce arayüz.
 - **Deneysel:** kilit ekranı saati (aşağıda "Bilinen sınırlar").
+
+## Ekran görüntüleri
+
+| Saat | Tarih | Hava durumu | Kurlar |
+| --- | --- | --- | --- |
+| ![Saat](docs/screenshots/01-saat.jpg) | ![Tarih](docs/screenshots/02-tarih.jpg) | ![Hava durumu](docs/screenshots/03-hava-durumu.jpg) | ![Kurlar](docs/screenshots/04-kurlar.jpg) |
+
+| Mavi alev | Ayarlar | Hakkında |
+| --- | --- | --- |
+| ![Mavi alev duvar kağıdı](docs/screenshots/05-mavi-alev.jpg) | ![Ayarlar menüsü](docs/screenshots/06-ayarlar.jpg) | ![Hakkında](docs/screenshots/07-hakkinda.jpg) |
 
 ## Kurulum
 
