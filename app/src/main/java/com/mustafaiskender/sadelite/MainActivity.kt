@@ -109,6 +109,9 @@ class MainActivity : Activity() {
 
     /** Açık menü; ekran kapanınca kilit ekranında görünmesin diye kapatılır. */
     private var activeDialog: AlertDialog? = null
+
+    /** Sistem seçicisi açılmadan önceki ana ekran duvar kağıdı kimliği. */
+    private var wallpaperIdBeforeChooser = NO_WALLPAPER_ID
     private val adapter = AppAdapter()
     private var backCallback: OnBackInvokedCallback? = null
 
@@ -246,6 +249,7 @@ class MainActivity : Activity() {
         refreshClock()
         refreshFeeds()
         root.postDelayed(feedTicker, FEED_TICK_MS)
+        lightenDimIfWallpaperChanged()
 
         // Kilitliyken ana sayfa hiçbir zaman görünmemeli.
         if (keyguard.isKeyguardLocked) {
@@ -1048,11 +1052,36 @@ class MainActivity : Activity() {
                 getString(R.string.wallpaper_foam_video) to { setVideoWallpaper(Prefs.VIDEO_FOAM) },
                 getString(R.string.wallpaper_ocean) to { setPhotoWallpaper("wallpapers/ocean.jpg") },
                 getString(R.string.wallpaper_black) to { setBlackWallpaper() },
-                getString(R.string.wallpaper_choose) to {
-                    openSystemApp(Intent.createChooser(Intent(Intent.ACTION_SET_WALLPAPER), null))
-                },
+                getString(R.string.wallpaper_choose) to { chooseOtherWallpaper() },
             ),
         )
+    }
+
+    /**
+     * Sistemin duvar kağıdı seçicisini açar. Dönüşte duvar kağıdı gerçekten değişmişse ve karartma
+     * "tam siyah" ise [lightenDimIfWallpaperChanged] karartmayı hafifletir; yoksa yeni duvar kağıdı
+     * hiç görünmezdi.
+     */
+    private fun chooseOtherWallpaper() {
+        wallpaperIdBeforeChooser = homeWallpaperId()
+        openSystemApp(Intent.createChooser(Intent(Intent.ACTION_SET_WALLPAPER), null))
+    }
+
+    private fun homeWallpaperId() = try {
+        getSystemService(WallpaperManager::class.java).getWallpaperId(WallpaperManager.FLAG_SYSTEM)
+    } catch (e: Exception) {
+        NO_WALLPAPER_ID
+    }
+
+    private fun lightenDimIfWallpaperChanged() {
+        val before = wallpaperIdBeforeChooser
+        if (before == NO_WALLPAPER_ID) return
+        wallpaperIdBeforeChooser = NO_WALLPAPER_ID
+        val now = homeWallpaperId()
+        if (now != NO_WALLPAPER_ID && now != before && prefs.dim == Prefs.DIM_ALPHAS.lastIndex) {
+            prefs.dim = 0
+            scrim.animate().alpha(targetScrim()).setDuration(300)
+        }
     }
 
     /**
@@ -1089,7 +1118,7 @@ class MainActivity : Activity() {
 
     /**
      * Sade ile gelen bir fotoğrafı ana ekran duvar kağıdı yapar ve fotoğraf görünsün diye
-     * karartmayı en hafif seviyeye alır. Kilit ekranına dokunmaz. Kaynaklar: wallpaper/KAYNAK.txt
+     * karartmayı en hafif seviyeye alır. Kilit ekranına dokunmaz. Kaynaklar: CREDITS.md
      */
     private fun setPhotoWallpaper(asset: String) {
         Thread {
@@ -1401,6 +1430,8 @@ class MainActivity : Activity() {
     companion object {
         /** Liste açıkken arka planın en az bu kadar koyu olması okunurluğu korur. */
         const val DRAWER_DIM = 0.88f
+
+        const val NO_WALLPAPER_ID = -1
 
         const val SITE_URL = "https://mustafaiskender.com"
         const val WEATHER_SOURCE_URL = "https://open-meteo.com/"
