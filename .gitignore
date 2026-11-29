@@ -3,6 +3,7 @@
 .kotlin/
 build/
 app/build/
+dist/
 local.properties
 
 # İmza anahtarı ve parolaları: asla depoya girmez
